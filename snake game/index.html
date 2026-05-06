@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Munch Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="score-panel" aria-label="Game stats">
+      <div>
+        <span class="label">Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div>
+        <span class="label">Best</span>
+        <strong id="bestScore">0</strong>
+      </div>
+      <div>
+        <span class="label">Mood</span>
+        <strong id="mood">Hungry</strong>
+      </div>
+    </section>
+
+    <section class="stage-wrap" aria-label="Snake game">
+      <canvas id="game" width="560" height="560"></canvas>
+      <div id="overlay" class="overlay is-visible">
+        <h1>Fruit Munch Snake</h1>
+        <p id="overlayText">Gobble fruit, grow longer, and slide through the walls like a noodle magician.</p>
+        <button id="startBtn" type="button">Start Game</button>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Controls">
+      <button class="arrow" type="button" data-dir="up" aria-label="Move up">▲</button>
+      <div>
+        <button class="arrow" type="button" data-dir="left" aria-label="Move left">◀</button>
+        <button class="arrow" type="button" data-dir="down" aria-label="Move down">▼</button>
+        <button class="arrow" type="button" data-dir="right" aria-label="Move right">▶</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
